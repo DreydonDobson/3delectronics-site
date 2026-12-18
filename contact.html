@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; form-action 'self' https://api.web3forms.com; object-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src https://api.web3forms.com" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Contact - 3D Electronics</title>
+  <meta name="description" content="Get a quote for repair, parts sourcing, logo/web design, or 3D printing." />
+  <meta name="theme-color" content="#0e0f12" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contact - 3D Electronics" />
+  <meta property="og:description" content="Get a quote for repair, parts sourcing, logo/web design, or 3D printing in Kingston, Ontario." />
+  <meta property="og:url" content="https://3delectronics.ca/contact" />
+  <meta property="og:image" content="https://3delectronics.ca/images/3de_banner_cropped.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Contact - 3D Electronics" />
+  <meta name="twitter:description" content="Get a quote for repair, parts sourcing, logo/web design, or 3D printing." />
+  <meta name="twitter:image" content="https://3delectronics.ca/images/3de_banner_cropped.png" />
+
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+  <link rel="stylesheet" href="styles.css?v=20261217" />
+  <script defer src="script.js?v=20261217"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="3D Electronics Home">
+        <img src="images/3delogo.png" alt="3D Electronics Logo" class="logo" width="383" height="85" />
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="book.html">Book</a></li>
+          <li><a href="blog.html">Guides</a></li>
+          <li><a class="active cta" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="pad-top">
+    <section class="container">
+      <h1 class="page-title">Contact</h1>
+      <p class="lead">Tell me what you need. You'll get a clear quote and a realistic timeline.</p>
+
+      <div class="grid-2">
+        <form data-web3forms data-thanks="thanks.html"
+          name="contact"
+          method="POST"
+          class="card form"
+          id="contact-form"
+          action="https://api.web3forms.com/submit"
+        >
+          <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+          <input type="hidden" name="subject" value="New contact request from the 3D Electronics site" />
+          <input type="hidden" name="from_name" value="3D Electronics website" />
+          <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off" hidden />
+
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required />
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone (optional)</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+1 613-XXX-XXXX" />
+          </div>
+
+          <div class="field">
+            <label for="service">Service</label>
+            <select id="service" name="service" required>
+              <option value="">Choose one...</option>
+              <option>Repair</option>
+              <option>Parts sourcing</option>
+              <option>Logo/Brand</option>
+              <option>Website</option>
+              <option>3D printing</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="field full-width">
+            <label for="message">Details</label>
+            <textarea id="message" name="message" rows="6" placeholder="Model, issue, deadlines, or goals..." required></textarea>
+          </div>
+
+          <fieldset class="field full-width inline">
+            <legend>Preferred contact</legend>
+            <label><input type="radio" name="pref" value="email" checked /> Email</label>
+            <label><input type="radio" name="pref" value="text" /> Text</label>
+            <label><input type="radio" name="pref" value="phone" /> Phone call</label>
+          </fieldset>
+
+          <div class="field full-width">
+            <label class="checkbox">
+              <input type="checkbox" id="consent" name="consent" required />
+              <span>I agree to be contacted regarding this request.</span>
+            </label>
+          </div>
+
+          <div class="form-actions full-width">
+            <button class="btn primary" type="submit">Send request</button>
+            <p class="tiny muted">You'll receive a reply within one business day.</p>
+          </div>
+        </form>
+
+        <aside class="card soft contact-card">
+          <h2>Get in touch</h2>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> <a href="mailto:dreydon.dobson@student.sl.on.ca">dreydon.dobson@student.sl.on.ca</a></li>
+            <li><strong>Text/Call:</strong> <a href="tel:+16135550100">+1 (613) 555-0100</a></li>
+            <li><strong>Service area:</strong> Kingston & nearby</li>
+            <li><strong>Hours:</strong> Mon-Sat, by appointment</li>
+          </ul>
+          <div class="note">
+            <p class="tiny">Data-safe process: hardware-only diagnostics and photos; no access to personal content. Please back up important data when possible.</p>
+          </div>
+          <a class="btn ghost" href="services.html">View services</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand small">
+          <img src="images/3delogo.png" alt="3D Electronics Logo" class="logo" width="225" height="50" />
+        </div>
+        <p class="muted">Serving Kingston and surrounding area - Mon-Sat</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="index.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="book.html">Book</a></li>
+          <li><a href="blog.html">Guides</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="foot-note">
+        <p class="tiny">&copy; <span id="year"></span> 3D Electronics. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+

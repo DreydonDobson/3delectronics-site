@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; form-action 'self' https://api.web3forms.com; object-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src https://api.web3forms.com" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Guides & FAQs - 3D Electronics</title>
+  <meta name="description" content="Helpful articles, guides and FAQs on repairs, maintenance, design and 3D printing from 3D Electronics." />
+  <meta name="theme-color" content="#0e0f12" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Guides & FAQs - 3D Electronics" />
+  <meta property="og:description" content="Helpful articles, guides and FAQs on repairs, maintenance, design and 3D printing from 3D Electronics." />
+  <meta property="og:url" content="https://3delectronics.ca/blog" />
+  <meta property="og:image" content="https://3delectronics.ca/images/3de_banner_cropped.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Guides & FAQs - 3D Electronics" />
+  <meta name="twitter:description" content="Helpful articles, guides and FAQs on repairs, maintenance, design and 3D printing." />
+  <meta name="twitter:image" content="https://3delectronics.ca/images/3de_banner_cropped.png" />
+
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+  <link rel="stylesheet" href="styles.css?v=20261217" />
+  <script defer src="script.js?v=20261217"></script>
+
+  <!-- JSON-LD FAQPage Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is it worth fixing my phone?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "If the repair costs less than 50% of a comparable refurbished device, it's usually worth it. Consider data and downtime: if you need your phone right away or have irreplaceable photos, repair saves time. Older devices with outdated OS or broken logic boards may be better candidates for a trade-in."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is board-level repair?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Instead of replacing an entire logic board, we identify and replace individual components—tiny chips, capacitors and connectors. This requires specialized equipment and training but often salvages important data and saves money compared to a board swap. Board-level work includes no-power and boot-loop diagnoses via short detection, replacing damaged connectors (USB-C, lightning, headphone jacks), and recovering data by microsoldering and chip-off techniques."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I care for 3D printed parts?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "PLA is rigid and loves cool temperatures; PETG is tougher and heat-resistant; TPU is flexible. Keep PLA away from car dashboards and sunny windows—it can warp. Lightly sand PETG parts before painting; use epoxy for a glossy finish. Use TPU parts for flexible hinges and vibration mounts; avoid prolonged sunlight."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="3D Electronics Home">
+        <img src="images/3delogo.png" alt="3D Electronics Logo" class="logo" width="383" height="85" />
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="book.html">Book</a></li>
+          <li><a class="active" href="blog.html">Guides</a></li>
+          <li><a class="cta" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="pad-top">
+    <section class="container">
+      <h1 class="page-title">Guides & FAQs</h1>
+      <p class="lead">Learn how to care for your devices, understand our process and get tips on design and printing.</p>
+
+      <!-- Featured article -->
+      <div class="blog-featured">
+        <article class="card">
+          <h2>What is board-level repair?</h2>
+          <p class="lead">Most shops replace whole boards. We go deeper: microsoldering, short-detection and chip-level data recovery. Learn what this means and how it saves your data when conventional repairs fail.</p>
+          <a class="btn ghost" href="#board-level">Read full guide →</a>
+        </article>
+      </div>
+
+      <!-- Articles list -->
+      <div class="blog-list">
+        <article class="card soft">
+          <h2>Is it worth fixing my phone?</h2>
+          <p>Wondering if you should repair your cracked screen or water-damaged phone? We break down when a repair makes financial sense and when a refurb swap might be smarter.</p>
+          <a class="text-link" href="#worth-fixing">Read more →</a>
+        </article>
+        <article class="card soft">
+          <h2>Caring for 3D printed parts</h2>
+          <p>PLA, PETG and TPU have different properties. Here's how to finish, assemble and maintain your printed brackets, enclosures and prototypes.</p>
+          <a class="text-link" href="#3d-care">Read more →</a>
+        </article>
+      </div>
+
+      <!-- Detailed posts (anchor targets) -->
+      <hr aria-hidden="true"/>
+      <article id="worth-fixing" class="guide">
+        <h2>Is it worth fixing my phone?</h2>
+        <p>We get this question daily. A few quick rules of thumb:</p>
+        <ul class="checklist">
+          <li>If the repair costs less than 50% of a comparable refurb, it's usually worth it.</li>
+          <li>Consider data and downtime: if you need your phone right away or have irreplaceable photos, repair saves time.</li>
+          <li>Older devices with outdated OS or broken logic boards may be better candidates for a trade-in.</li>
+        </ul>
+        <p>Still unsure? Send us your model and we'll advise—no pressure.</p>
+      </article>
+      <hr aria-hidden="true"/>
+      <article id="board-level" class="guide">
+        <h2>What is board-level repair?</h2>
+        <p>Instead of replacing an entire logic board, we identify and replace individual components—tiny chips, capacitors and connectors. This requires specialized equipment and training but often salvages important data and saves money compared to a board swap.</p>
+        <p>Board-level work includes:</p>
+        <ul class="checklist">
+          <li>No-power and boot-loop diagnoses via short detection</li>
+          <li>Replacing damaged connectors (USB-C, lightning, headphone jacks)</li>
+          <li>Recovering data by microsoldering and chip-off techniques</li>
+        </ul>
+      </article>
+      <hr aria-hidden="true"/>
+      <article id="3d-care" class="guide">
+        <h2>Caring for 3D printed parts</h2>
+        <p>PLA is rigid and loves cool temperatures; PETG is tougher and heat-resistant; TPU is flexible. To get the most from your prints:</p>
+        <ul class="checklist">
+          <li>Keep PLA away from car dashboards and sunny windows—it can warp.</li>
+          <li>Lightly sand PETG parts before painting; use epoxy for a glossy finish.</li>
+          <li>Use TPU parts for flexible hinges and vibration mounts; avoid prolonged sunlight.</li>
+        </ul>
+        <p>Need a custom bracket or enclosure? Visit our <a href="book.html" class="text-link">booking page</a> to request a print.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand small">
+          <img src="images/3delogo.png" alt="3D Electronics Logo" class="logo" width="225" height="50" />
+        </div>
+        <p class="muted">Serving Kingston and surrounding area - Mon-Sat</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="index.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="book.html">Book</a></li>
+          <li><a href="blog.html">Guides</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="foot-note">
+        <p class="tiny">&copy; <span id="year"></span> 3D Electronics. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+

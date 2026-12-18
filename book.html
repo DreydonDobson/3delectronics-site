@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; form-action 'self' https://api.web3forms.com; object-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src https://api.web3forms.com" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Book or Request a Quote - 3D Electronics</title>
+  <meta name="description" content="Request a repair, parts hunt, design consultation or printing slot. Structured form for clear quotes and bookings." />
+  <meta name="theme-color" content="#0e0f12" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Book or Request a Quote - 3D Electronics" />
+  <meta property="og:description" content="Request a repair, parts hunt, design consultation or printing slot. Structured form for clear quotes and bookings." />
+  <meta property="og:url" content="https://3delectronics.ca/book" />
+  <meta property="og:image" content="https://3delectronics.ca/images/3de_banner_cropped.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Book or Request a Quote - 3D Electronics" />
+  <meta name="twitter:description" content="Request a repair, parts hunt, design consultation or printing slot." />
+  <meta name="twitter:image" content="https://3delectronics.ca/images/3de_banner_cropped.png" />
+
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+  <link rel="stylesheet" href="styles.css?v=20261217" />
+  <script defer src="script.js?v=20261217"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="3D Electronics Home">
+        <img src="images/3delogo.png" alt="3D Electronics Logo" class="logo" width="383" height="85" />
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a class="active" href="book.html">Book</a></li>
+          <li><a href="blog.html">Guides</a></li>
+          <li><a class="cta" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="pad-top">
+    <section class="container">
+      <h1 class="page-title">Book or Request a Quote</h1>
+      <p class="lead">Provide details about your device or project. We'll respond with a detailed quote and schedule.</p>
+
+      <div class="grid-2">
+        <!-- Booking form, sent through Web3Forms (see script.js) -->
+        <form data-web3forms data-thanks="thanks.html" name="booking" method="POST" class="card form" action="https://api.web3forms.com/submit">
+          <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+          <input type="hidden" name="subject" value="New booking request from the 3D Electronics site" />
+          <input type="hidden" name="from_name" value="3D Electronics website" />
+          <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off" hidden />
+
+          <div class="field">
+            <label for="customer-name">Your name</label>
+            <input id="customer-name" name="customer-name" type="text" autocomplete="name" required />
+          </div>
+
+          <div class="field">
+            <label for="customer-email">Email</label>
+            <input id="customer-email" name="customer-email" type="email" autocomplete="email" required />
+          </div>
+
+          <div class="field">
+            <label for="customer-phone">Phone (optional)</label>
+            <input id="customer-phone" name="customer-phone" type="tel" autocomplete="tel" placeholder="+1 613-XXX-XXXX" />
+          </div>
+
+          <div class="field">
+            <label for="booking-service">Service</label>
+            <select id="booking-service" name="booking-service" required>
+              <option value="">Choose one...</option>
+              <option>Same-day repair</option>
+              <option>Board-level or data rescue</option>
+              <option>Parts sourcing</option>
+              <option>Logo or branding</option>
+              <option>Website creation</option>
+              <option>3D printing</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="device-model">Device or project details</label>
+            <input id="device-model" name="device-model" type="text" placeholder="Model / project description" required />
+          </div>
+
+          <div class="field">
+            <label for="deadline">Preferred timeframe</label>
+            <select id="deadline" name="deadline">
+              <option value="As soon as possible">As soon as possible</option>
+              <option value="Within a week">Within a week</option>
+              <option value="Within two weeks">Within two weeks</option>
+              <option value="Flexible">Flexible</option>
+            </select>
+          </div>
+
+          <div class="field full-width">
+            <label for="additional-info">Additional details</label>
+            <textarea id="additional-info" name="additional-info" rows="6" placeholder="Symptoms, design requirements, material requests..."></textarea>
+          </div>
+
+          <fieldset class="field full-width inline">
+            <legend>Preferred contact method</legend>
+            <label><input type="radio" name="contact-pref" value="email" checked /> Email</label>
+            <label><input type="radio" name="contact-pref" value="text" /> Text</label>
+            <label><input type="radio" name="contact-pref" value="phone" /> Phone call</label>
+          </fieldset>
+
+          <div class="field full-width">
+            <label class="checkbox">
+              <input type="checkbox" id="booking-consent" name="booking-consent" required />
+              <span>I agree to be contacted regarding this booking or quote.</span>
+            </label>
+          </div>
+
+          <div class="form-actions full-width">
+            <button class="btn primary" type="submit">Submit request</button>
+            <p class="tiny muted">We'll respond within one business day.</p>
+          </div>
+        </form>
+
+        <!-- Sidebar with booking info -->
+        <aside class="card soft contact-card">
+          <h2>Need help before booking?</h2>
+          <p class="muted">Check our pricing page for typical costs. For general questions, visit our guides or reach out via email or phone.</p>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> <a href="mailto:dreydon.dobson@student.sl.on.ca">dreydon.dobson@student.sl.on.ca</a></li>
+            <li><strong>Text/Call:</strong> <a href="tel:+16135550100">+1 (613) 555-0100</a></li>
+            <li><strong>Service area:</strong> Kingston & nearby</li>
+            <li><strong>Hours:</strong> Mon-Sat, by appointment</li>
+          </ul>
+          <a class="btn ghost" href="pricing.html">View pricing</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand small">
+          <img src="images/3delogo.png" alt="3D Electronics Logo" class="logo" width="225" height="50" />
+        </div>
+        <p class="muted">Serving Kingston and surrounding area - Mon-Sat</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="index.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="book.html">Book</a></li>
+          <li><a href="blog.html">Guides</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="foot-note">
+        <p class="tiny">&copy; <span id="year"></span> 3D Electronics. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+
